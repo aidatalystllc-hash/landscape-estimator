@@ -16,7 +16,7 @@ export const SERVICES: ServiceDefinition[] = [
   {
     id: 'mowing',
     name: 'Lawn Mowing',
-    description: 'Mow, edge, trim, and blow — every visit.',
+    description: 'Mow, edge, trim, and blow on every visit.',
     category: ['maintenance', 'onetime'],
     unit: 'per visit',
     icon: '🌿',

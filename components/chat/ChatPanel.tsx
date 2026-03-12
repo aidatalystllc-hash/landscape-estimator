@@ -9,7 +9,7 @@ interface Message {
   content: string;
 }
 
-const WELCOME = "Hi! I'm here to help answer questions about your estimate or our services. What can I help you with?";
+const WELCOME = "Hi there! I'm the Greenline Outdoor Co. assistant. I can help you understand your estimate, answer questions about our services, or help you figure out what you need. What would you like to know?";
 
 export default function ChatPanel() {
   const [messages, setMessages] = useState<Message[]>([
@@ -18,6 +18,7 @@ export default function ChatPanel() {
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
   const [open, setOpen] = useState(true);
+  const [isDemo, setIsDemo] = useState(false);
   const bottomRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -39,7 +40,7 @@ export default function ChatPanel() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           message: msg,
-          history: messages.slice(-8),
+          history: messages.slice(-10),
         }),
       });
 
@@ -47,6 +48,7 @@ export default function ChatPanel() {
       if (res.ok) {
         const data = await res.json();
         reply = data.reply || reply;
+        if (data.mode === 'demo') setIsDemo(true);
       }
       setMessages((prev) => [...prev, { role: 'assistant', content: reply }]);
     } catch {
@@ -68,8 +70,9 @@ export default function ChatPanel() {
 
   const QUICK_QUESTIONS = [
     'How accurate is this estimate?',
-    'Can I schedule a consultation?',
+    'What is included in mowing?',
     'Do you offer payment plans?',
+    'How soon can you start?',
   ];
 
   return (
@@ -86,7 +89,12 @@ export default function ChatPanel() {
             </svg>
           </div>
           <div>
-            <p className="text-sm font-semibold text-brand-charcoal">Greenline Assistant</p>
+            <div className="flex items-center gap-2">
+              <p className="text-sm font-semibold text-brand-charcoal">Greenline Assistant</p>
+              {isDemo && (
+                <span className="text-xs bg-amber-100 text-amber-700 px-1.5 py-0.5 rounded font-medium">Demo</span>
+              )}
+            </div>
             <p className="text-xs text-green-500 flex items-center gap-1">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 inline-block" />
               Online

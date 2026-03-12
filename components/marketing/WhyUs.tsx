@@ -65,7 +65,7 @@ export default function WhyUs() {
             The Greenline Difference
           </h2>
           <p className="text-gray-500 mt-3 max-w-xl mx-auto">
-            {"We're not the cheapest — we're the best value. Here's why hundreds of homeowners choose us year after year."}
+            {"We're not the cheapest option. We're the best value. Here's why hundreds of homeowners choose us year after year."}
           </p>
         </div>
 
@@ -87,7 +87,7 @@ export default function WhyUs() {
             { value: '10+', label: 'Years in Business' },
             { value: '500+', label: 'Properties Served' },
             { value: '98%', label: 'Satisfaction Rate' },
-            { value: '$0', label: 'Hidden Fees — Ever' },
+            { value: '$0', label: 'Hidden Fees. Ever.' },
           ].map((stat) => (
             <div key={stat.label}>
               <div className="text-3xl font-extrabold text-brand-green mb-1">{stat.value}</div>

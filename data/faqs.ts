@@ -56,7 +56,7 @@ export const FAQS: FAQ[] = [
   {
     question: 'Do you offer any discounts or packages?',
     answer:
-      "Yes! Customers who bundle mowing with a fertilization program receive a 10% discount. Annual contracts for maintenance services include two free service visits. Ask us about our referral program — you get a free mow for every customer you refer.",
+      "Yes! Customers who bundle mowing with a fertilization program receive a 10% discount. Annual contracts for maintenance services include two free service visits. Ask us about our referral program. You get a free mow for every customer you refer.",
     category: 'pricing',
   },
   {

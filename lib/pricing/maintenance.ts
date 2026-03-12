@@ -42,7 +42,7 @@ export function calculateMowing(
   return {
     serviceId: 'mowing',
     name: 'Lawn Mowing',
-    description: `Mow, edge, trim, and blow — ${freqLabel}`,
+    description: `Mow, edge, trim, and blow (${freqLabel})`,
     priceRange: range(adjusted),
     frequency: freq,
     assumptions,
@@ -58,7 +58,7 @@ export function calculateFertilization(
   const perApp = Math.max(thousands * config.fertilization.ratePerThousandSqFt, 55);
   const assumptions = [
     `Lawn area: ~${sqFt.toLocaleString()} sq ft`,
-    'Per-application price — typically 4–6 applications/year',
+    'Per-application price, typically 4-6 applications per year',
     'Includes slow-release granular fertilizer',
   ];
   return {
@@ -147,7 +147,7 @@ export function calculateShrubTrimming(
     priceRange: range(cost, 0.88, 1.2),
     assumptions: [
       `Estimated ${numShrubs} shrubs/hedges`,
-      'Price per visit — frequency TBD',
+      'Price per visit, frequency to be determined',
       'Clippings hauled away',
     ],
   };
@@ -167,7 +167,7 @@ export function calculateLeafRemoval(
     priceRange: range(cost, 0.8, 1.3),
     assumptions: [
       `Lawn area: ~${sqFt.toLocaleString()} sq ft`,
-      'Per-visit price — typically 2–4 visits in fall',
+      'Per-visit price, typically 2-4 visits in fall',
       'Haul-away included',
       'Price varies by leaf volume',
     ],

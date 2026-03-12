@@ -40,7 +40,7 @@ export default function ServiceCards() {
             Full-Service Outdoor Care
           </h2>
           <p className="text-gray-500 mt-3 max-w-xl mx-auto">
-            From weekly lawn maintenance to full landscape installations — one company for every outdoor need.
+            From weekly lawn maintenance to full landscape installations. One company for every outdoor need.
           </p>
         </div>
 

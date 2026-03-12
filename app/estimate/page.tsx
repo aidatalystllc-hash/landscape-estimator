@@ -19,7 +19,7 @@ export default function EstimatePage() {
               Get Your Free Estimate
             </h1>
             <p className="text-lg text-gray-600 max-w-xl mx-auto">
-              Tell us about your project and we&apos;ll give you an instant price range — no salesperson required.
+              Tell us about your project and we&apos;ll give you an instant price range. No salesperson required.
             </p>
           </div>
           <EstimateTypePicker />

@@ -9,8 +9,8 @@ import { Card } from '@/components/ui/Card';
 import type { PropertyType, PropertyCondition } from '@/lib/pricing/types';
 
 const SIZE_GUIDE = [
-  { label: 'Small — city lot', sqFt: 2000, example: 'Typical urban row home' },
-  { label: 'Average residential', sqFt: 5000, example: '~0.1 acre — most suburban homes' },
+  { label: 'Small city lot', sqFt: 2000, example: 'Typical urban row home' },
+  { label: 'Average residential', sqFt: 5000, example: '~0.1 acre, most suburban homes' },
   { label: 'Large residential', sqFt: 10000, example: '~0.25 acre' },
   { label: 'Large lot', sqFt: 20000, example: '~0.5 acre' },
   { label: 'Small acreage', sqFt: 43560, example: '1 acre' },
@@ -108,7 +108,7 @@ export default function PropertyDetailsStep({ onNext, onBack }: Props) {
                   className="text-left text-xs px-3 py-1.5 rounded-lg hover:bg-brand-green hover:text-white bg-white border border-gray-200 transition-colors group"
                 >
                   <span className="font-medium">{g.label}</span>
-                  <span className="text-gray-400 group-hover:text-green-100 ml-1">— {g.sqFt.toLocaleString()} sq ft</span>
+                  <span className="text-gray-400 group-hover:text-green-100 ml-1">({g.sqFt.toLocaleString()} sq ft)</span>
                 </button>
               ))}
             </div>

@@ -15,7 +15,7 @@ export default function QuotesPage() {
         <main className="max-w-7xl mx-auto px-4 py-8">
           <div className="mb-6">
             <h1 className="text-2xl font-bold text-brand-charcoal">Quote Library</h1>
-            <p className="text-gray-500 text-sm mt-1">All quotes — draft, sent, and closed.</p>
+            <p className="text-gray-500 text-sm mt-1">All quotes: draft, sent, and closed.</p>
           </div>
           <QuoteList />
         </main>

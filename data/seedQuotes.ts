@@ -3,7 +3,7 @@ import type { Quote } from '@/lib/pricing/types';
 export const SEED_QUOTES: Quote[] = [
   {
     id: 'quote-001',
-    title: 'Weekly Lawn Mowing — Residential',
+    title: 'Weekly Lawn Mowing: Residential',
     customerName: 'Jennifer Walsh',
     customerEmail: 'jennifer.walsh@email.com',
     customerPhone: '(555) 214-8830',
@@ -70,7 +70,7 @@ export const SEED_QUOTES: Quote[] = [
   },
   {
     id: 'quote-002',
-    title: 'Full Lawn Care Program — HOA Common Areas',
+    title: 'Full Lawn Care Program: HOA Common Areas',
     customerName: 'Riverside HOA',
     customerEmail: 'manager@riversidehoa.org',
     customerPhone: '(555) 388-9900',
@@ -81,7 +81,7 @@ export const SEED_QUOTES: Quote[] = [
     lineItems: [
       {
         id: 'li-002-1',
-        description: 'Weekly mowing — 3.2 acres of turf',
+        description: 'Weekly mowing, 3.2 acres of turf',
         quantity: 26,
         unit: 'visits',
         unitPrice: 420,
@@ -141,13 +141,13 @@ export const SEED_QUOTES: Quote[] = [
     taxAmount: 0,
     grandTotal: 14080,
     grossMarginPct: 38,
-    notes: 'Full season program April–October. HOA board approval needed by June 1.',
+    notes: 'Full season program April through October. HOA board approval needed by June 1.',
     validUntil: '2024-06-01',
     terms: 'Billed monthly. Net 30. Annual contract with 30-day notice to cancel.',
   },
   {
     id: 'quote-003',
-    title: 'Mulch Installation — 15 Yards',
+    title: 'Mulch Installation: 15 Yards',
     customerName: 'David & Karen Peterson',
     customerEmail: 'dpeterson@gmail.com',
     customerPhone: '(555) 772-4419',
@@ -158,7 +158,7 @@ export const SEED_QUOTES: Quote[] = [
     lineItems: [
       {
         id: 'li-003-1',
-        description: 'Premium hardwood mulch — 15 cubic yards',
+        description: 'Premium hardwood mulch, 15 cubic yards',
         quantity: 15,
         unit: 'yards',
         unitPrice: 55,
@@ -214,7 +214,7 @@ export const SEED_QUOTES: Quote[] = [
   },
   {
     id: 'quote-004',
-    title: 'Patio Installation — 400 sq ft Bluestone',
+    title: 'Patio Installation: 400 sq ft Bluestone',
     customerName: 'Michael Torres',
     customerEmail: 'm.torres@outlook.com',
     customerPhone: '(555) 641-2277',
@@ -225,7 +225,7 @@ export const SEED_QUOTES: Quote[] = [
     lineItems: [
       {
         id: 'li-004-1',
-        description: 'Bluestone irregular flagging — 400 sq ft',
+        description: 'Bluestone irregular flagging, 400 sq ft',
         quantity: 400,
         unit: 'sq ft',
         unitPrice: 8.5,
@@ -235,7 +235,7 @@ export const SEED_QUOTES: Quote[] = [
       },
       {
         id: 'li-004-2',
-        description: 'Crushed stone base — 10 tons',
+        description: 'Crushed stone base, 10 tons',
         quantity: 10,
         unit: 'tons',
         unitPrice: 65,
@@ -265,7 +265,7 @@ export const SEED_QUOTES: Quote[] = [
       },
       {
         id: 'li-004-5',
-        description: 'Installation labor — flagstone setting & jointing',
+        description: 'Installation labor: flagstone setting and jointing',
         quantity: 28,
         unit: 'hours',
         unitPrice: 65,
@@ -275,7 +275,7 @@ export const SEED_QUOTES: Quote[] = [
       },
       {
         id: 'li-004-6',
-        description: 'Polymeric sand — 4 bags',
+        description: 'Polymeric sand, 4 bags',
         quantity: 4,
         unit: 'bags',
         unitPrice: 38,
@@ -332,7 +332,7 @@ export const SEED_QUOTES: Quote[] = [
     lineItems: [
       {
         id: 'li-005-1',
-        description: 'Spring cleanup — leaf removal, bed edging, debris haul',
+        description: 'Spring cleanup: leaf removal, bed edging, debris haul',
         quantity: 1,
         unit: 'flat',
         unitPrice: 225,
@@ -362,7 +362,7 @@ export const SEED_QUOTES: Quote[] = [
       },
       {
         id: 'li-005-4',
-        description: 'Spring fertilization — 5,200 sq ft',
+        description: 'Spring fertilization, 5,200 sq ft',
         quantity: 1,
         unit: 'application',
         unitPrice: 55,
@@ -382,13 +382,13 @@ export const SEED_QUOTES: Quote[] = [
     taxAmount: 0,
     grandTotal: 441,
     grossMarginPct: 40,
-    notes: 'Returning customer from last year. Prefer morning appointment. Dog in backyard — keep gate closed.',
+    notes: 'Returning customer from last year. Prefer morning appointment. Dog in backyard, please keep gate closed.',
     validUntil: '2024-05-08',
     terms: 'Payment due within 10 days of service.',
   },
   {
     id: 'quote-006',
-    title: 'Retaining Wall — 50 Linear Feet',
+    title: 'Retaining Wall: 50 Linear Feet',
     customerName: 'Robert & Ann Castillo',
     customerEmail: 'rcastillo@comcast.net',
     customerPhone: '(555) 483-7761',
@@ -399,7 +399,7 @@ export const SEED_QUOTES: Quote[] = [
     lineItems: [
       {
         id: 'li-006-1',
-        description: 'Allan Block retaining wall block — 50 LF x 3 ft high',
+        description: 'Allan Block retaining wall block, 50 LF x 3 ft high',
         quantity: 1,
         unit: 'lot',
         unitPrice: 1850,
@@ -459,7 +459,7 @@ export const SEED_QUOTES: Quote[] = [
       },
       {
         id: 'li-006-7',
-        description: 'Topsoil — grade and restore slope behind wall',
+        description: 'Topsoil: grade and restore slope behind wall',
         quantity: 4,
         unit: 'yards',
         unitPrice: 45,

@@ -3,7 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: {
-    default: 'Greenline Outdoor Co. — Landscaping Estimates',
+    default: 'Greenline Outdoor Co. | Landscaping Estimates',
     template: '%s | Greenline Outdoor Co.',
   },
   description:

@@ -34,7 +34,7 @@ export const UPSELLS: UpsellSuggestion[] = [
     triggerServices: ['mowing', 'fertilization'],
     estimatedAdd: 65,
     addUnit: 'per application',
-    benefit: 'Applied in early spring and fall — prevents 95% of annual weeds.',
+    benefit: 'Applied in early spring and fall. Prevents 95% of annual weeds.',
   },
   {
     id: 'upsell-mulch',
@@ -57,7 +57,7 @@ export const UPSELLS: UpsellSuggestion[] = [
   {
     id: 'upsell-irrigation',
     title: 'Consider an Irrigation System',
-    description: 'Newly installed sod needs consistent water — automate it.',
+    description: 'Newly installed sod needs consistent water. Automate it.',
     triggerServices: ['sod_install'],
     estimatedAdd: 2800,
     addUnit: 'starting at',

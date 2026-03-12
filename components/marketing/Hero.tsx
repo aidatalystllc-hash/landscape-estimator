@@ -23,7 +23,7 @@ export default function Hero() {
           </h1>
 
           <p className="text-lg md:text-xl text-gray-300 leading-relaxed mb-8 max-w-xl">
-            Professional lawn care, landscaping, and outdoor services. Get an instant price estimate in under 2 minutes — no pushy sales calls.
+            Professional lawn care, landscaping, and outdoor services. Get an instant price estimate in under 2 minutes. No pushy sales calls.
           </p>
 
           {/* CTAs */}

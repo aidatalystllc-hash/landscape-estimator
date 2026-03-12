@@ -69,7 +69,7 @@ export function calculateEstimate(input: EstimateInput): EstimateResult {
     switch (selection.serviceId) {
       case 'mowing':
         lineItems.push(calculateMowing(config, propertyDetails, selection));
-        included.push('Mow, edge, trim, and blow — every visit');
+        included.push('Mow, edge, trim, and blow on every visit');
         break;
       case 'fertilization':
         lineItems.push(calculateFertilization(config, propertyDetails));
@@ -81,7 +81,7 @@ export function calculateEstimate(input: EstimateInput): EstimateResult {
         break;
       case 'aeration':
         lineItems.push(calculateAeration(config, propertyDetails));
-        included.push('Core aeration — reduces compaction');
+        included.push('Core aeration to reduce compaction');
         break;
       case 'overseeding':
         lineItems.push(calculateOverseeding(config, propertyDetails));
@@ -117,11 +117,11 @@ export function calculateEstimate(input: EstimateInput): EstimateResult {
         break;
       case 'spring_cleanup':
         lineItems.push(calculateSeasonalCleanup(config, propertyDetails, selection, 'spring'));
-        included.push('Spring cleanup — debris, edging, first mow');
+        included.push('Spring cleanup: debris, edging, first mow');
         break;
       case 'fall_cleanup':
         lineItems.push(calculateSeasonalCleanup(config, propertyDetails, selection, 'fall'));
-        included.push('Fall cleanup — leaves, trim, winter prep');
+        included.push('Fall cleanup: leaves, trim, winter prep');
         break;
       default:
         break;

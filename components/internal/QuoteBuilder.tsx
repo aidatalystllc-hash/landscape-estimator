@@ -164,7 +164,7 @@ export default function QuoteBuilder({ quoteId }: Props) {
                 label="Quote Title"
                 value={quote.title}
                 onChange={(e) => setField('title', e.target.value)}
-                placeholder="e.g. Weekly Lawn Mowing — Smith Residence"
+                placeholder="e.g. Weekly Lawn Mowing for Smith Residence"
                 className="sm:col-span-2"
               />
               <Input
